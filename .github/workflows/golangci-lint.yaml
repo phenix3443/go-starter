@@ -1,0 +1,29 @@
+name: golangci lint
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  golangci:
+    name: golangci
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+      - name: Run golangci-lint
+        uses: golangci/golangci-lint-action@v9
+        with:
+          # v2.15.0 rejects `exhaustive.check: map` in .golangci.yml (renamed to mapliteral); migrate the config before bumping.
+          version: v2.14.0
+          # Existing code predates this config (109 findings); report only issues introduced by the change.
+          only-new-issues: true
