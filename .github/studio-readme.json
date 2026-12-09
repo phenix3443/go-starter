@@ -1,0 +1,17 @@
+{
+  "title": "go-starter",
+  "description": "为 Golang 项目开发设计的基础模板，内置 VSCode Dev Container 支持、GitHub Actions CI/CD、统一代码规范校验、自动发布构建等常见开发工具链。",
+  "navigation": {
+    "配置管理": "#usage",
+    "开发": "#development",
+    "许可证": "#license",
+    "问题反馈": "https://github.com/phenix3443/go-starter/issues"
+  },
+  "badges": [
+    {
+      "label": "License: Apache-2.0",
+      "url": "https://github.com/phenix3443/go-starter/blob/main/LICENSE",
+      "image": "https://img.shields.io/github/license/phenix3443/go-starter"
+    }
+  ]
+}
