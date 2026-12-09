@@ -4,8 +4,3 @@
 default: true
 MD013: false
 MD024: false
-# README 顶部和支持区由组织模板生成（studio-header / studio-support）
-MD033:
-  allowed_elements: [a, div, img]
-MD041:
-  allow_preamble: true

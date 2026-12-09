@@ -318,3 +318,5 @@ make run-api-prod   # 运行生产环境 API
 
 </div>
 <!-- studio-support:end -->
+
+<!-- markdownlint-configure-file { "MD033": { "allowed_elements": ["a", "div", "img"] }, "MD041": { "allow_preamble": true } } -->
