@@ -23,6 +23,7 @@ jobs:
       - name: Run golangci-lint
         uses: golangci/golangci-lint-action@v9
         with:
-          version: v2.15.0
+          # v2.15.0 rejects `exhaustive.check: map` in .golangci.yml (renamed to mapliteral); migrate the config before bumping.
+          version: v2.14.0
           # Existing code predates this config (109 findings); report only issues introduced by the change.
           only-new-issues: true
